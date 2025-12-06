@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elmer's Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="nav-logo">Portfolio.</a>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#certificates">Certificates</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <img src="https://pixabay.com/get/g4f16b1f00dfc8bdf2d1b4380eb77a80f5845ba955d7fe9b83d8b95e63c15fc7b09e1319c46bd395c78d5b3d03670c83d2b5b66dccc4d4c60113794fede11b671_1280.jpg" alt="Ghibli Landscape" class="hero-bg">
+        <div class="hero-overlay"></div>
+        
+        <!-- CSS Particles -->
+        <div class="particles">
+            <div class="particle" style="width: 10px; height: 10px; left: 10%; top: 100%; animation-delay: 0s; animation-duration: 15s;"></div>
+            <div class="particle" style="width: 15px; height: 15px; left: 30%; top: 100%; animation-delay: 2s; animation-duration: 20s;"></div>
+            <div class="particle" style="width: 8px; height: 8px; left: 50%; top: 100%; animation-delay: 4s; animation-duration: 18s;"></div>
+            <div class="particle" style="width: 12px; height: 12px; left: 70%; top: 100%; animation-delay: 1s; animation-duration: 22s;"></div>
+            <div class="particle" style="width: 6px; height: 6px; left: 90%; top: 100%; animation-delay: 3s; animation-duration: 16s;"></div>
+        </div>
+
+        <div class="hero-content">
+            <span class="badge">3rd Year BSIT Student</span>
+            <h1 class="hero-title">Hello, I'm <span>Elmer Lopez</span></h1>
+            <p class="hero-subtitle">A 3rd year BSIT student passionate about creating meaningful digital experiences with a touch of magic.</p>
+            
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">
+                    View My Work <i data-lucide="wind"></i>
+                </a>
+                <a href="#contact" class="btn btn-secondary">
+                    Contact Me <i data-lucide="cloud"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <div class="illustrated-frame">
+                <div class="corner corner-tl"></div>
+                <div class="corner corner-tr"></div>
+                <div class="corner corner-bl"></div>
+                <div class="corner corner-br"></div>
+                
+                <div class="frame-title-wrapper">
+                    <h2 class="frame-title">About Me</h2>
+                </div>
+
+                <div class="about-content">
+                    <div class="profile-img-container">
+                        <img src="elmer1.jpg" alt="Profile" class="profile-img">
+                    </div>
+                    <div class="about-text">
+                        <p style="font-size: 1.125rem; margin-bottom: 1rem;">
+                            Hi there! I'm a 3rd-year BSIT student with a passion for building beautiful, functional, and user-friendly applications. 
+                            My journey in tech is driven by curiosity and a desire to solve real-world problems through code.
+                        </p>
+                        <p style="font-size: 1.125rem; margin-bottom: 1.5rem;">
+                            When I'm not coding, you can find me exploring nature, reading fantasy novels, or sketching ideas for my next project.
+                            I believe that technology should feel as natural and magical as the world around us.
+                        </p>
+                        
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <i data-lucide="user" class="info-icon"></i>
+                                <span>3rd Year BSIT Student</span>
+                            </div>
+                            <div class="info-item">
+                                <i data-lucide="map-pin" class="info-icon"></i>
+                                <span>Davao City, Philippines</span>
+                            </div>
+                            <div class="info-item">
+                                <i data-lucide="calendar" class="info-icon"></i>
+                                <span>Available for Internships</span>
+                            </div>
+                            <div class="info-item">
+                                <i data-lucide="mail" class="info-icon"></i>
+                                <span>Elmerjr_lopez@sjp2cd.edu.ph</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <div class="container">
+            <div class="illustrated-frame">
+                <div class="corner corner-tl"></div>
+                <div class="corner corner-tr"></div>
+                <div class="corner corner-bl"></div>
+                <div class="corner corner-br"></div>
+                
+                <div class="frame-title-wrapper">
+                    <h2 class="frame-title">Projects</h2>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card">
+                        <div class="project-img-container">
+                            <img src="petshop.webp" alt="EcoTrack Dashboard" class="project-img">
+                            <div class="project-links">
+                                <a href="#" class="icon-btn"><i data-lucide="code"></i></a>
+                                <a href="#" class="icon-btn"><i data-lucide="external-link"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Point Of Sale (POS)</h3>
+                            <p class="project-desc">A POS system for a pet shop helps streamline sales, track inventory, and manage transactions quickly and accurately. It reduces errors, keeps stock organized, and improves customer service by ensuring products are available when needed.</p>
+                            <div class="tags">
+                                <span class="tag">Java</span>
+                                <span class="tag">SQL</span>
+                                
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card">
+                        <div class="project-img-container">
+                            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&q=80&w=800" alt="Library Management System" class="project-img">
+                            <div class="project-links">
+                                <a href="#" class="icon-btn"><i data-lucide="code"></i></a>
+                                <a href="#" class="icon-btn"><i data-lucide="external-link"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Library Management System</h3>
+                            <p class="project-desc">Digital cataloging solution for St. John Paul library with real-time book availability and reservation features.</p>
+                            <div class="tags">
+                                <span class="tag">Java</span>
+                                <span class="tag">MySQL</span>
+                               
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card">
+                        <div class="project-img-container">
+                            <img src="announcement.jpg" alt="Student Portal App" class="project-img">
+                            <div class="project-links">
+                                <a href="#" class="icon-btn"><i data-lucide="code"></i></a>
+                                <a href="#" class="icon-btn"><i data-lucide="external-link"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">CampusAnnounce</h3>
+                            <p class="project-desc">CampusAnnounce is a simple and reliable school announcement system designed to deliver updates, events, and important information to students and staff in real time. It helps keep everyone informed, reduces missed announcements, and ensures smooth communication across the campus.</p>
+                            <div class="tags">
+                                <span class="tag">Java/Kotlin</span>
+                                <span class="tag">Firebase</span>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <div class="container">
+            <div class="illustrated-frame">
+                <div class="corner corner-tl"></div>
+                <div class="corner corner-tr"></div>
+                <div class="corner corner-bl"></div>
+                <div class="corner corner-br"></div>
+                
+                <div class="frame-title-wrapper">
+                    <h2 class="frame-title">Enchanted Skills</h2>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Skill 1 -->
+                    <div class="skill-card">
+                        <div class="skill-icon" style="background-color: rgba(76, 175, 80, 0.1);">
+                            <i data-lucide="layout" style="color: #4CAF50;"></i>
+                        </div>
+                        <div class="skill-info">
+                            <div class="skill-header">
+                                <span class="skill-name">Frontend Development</span>
+                                <span class="skill-level-text">85%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 85%; background-color: #4CAF50;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Skill 2 -->
+                    <div class="skill-card">
+                        <div class="skill-icon" style="background-color: rgba(33, 150, 243, 0.1);">
+                            <i data-lucide="server" style="color: #2196F3;"></i>
+                        </div>
+                        <div class="skill-info">
+                            <div class="skill-header">
+                                <span class="skill-name">Backend Systems</span>
+                                <span class="skill-level-text">50%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 50%; background-color: #2196F3;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Skill 3 -->
+                    <div class="skill-card">
+                        <div class="skill-icon" style="background-color: rgba(255, 152, 0, 0.1);">
+                            <i data-lucide="database" style="color: #FF9800;"></i>
+                        </div>
+                        <div class="skill-info">
+                            <div class="skill-header">
+                                <span class="skill-name">Database Management</span>
+                                <span class="skill-level-text">40%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 40%; background-color: #FF9800;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Skill 4 -->
+                    <div class="skill-card">
+                        <div class="skill-icon" style="background-color: rgba(156, 39, 176, 0.1);">
+                            <i data-lucide="terminal" style="color: #9C27B0;"></i>
+                        </div>
+                        <div class="skill-info">
+                            <div class="skill-header">
+                                <span class="skill-name">System Analysis</span>
+                                <span class="skill-level-text">80%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 80%; background-color: #9C27B0;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Skill 5 -->
+                    <div class="skill-card">
+                        <div class="skill-icon" style="background-color: rgba(244, 67, 54, 0.1);">
+                            <i data-lucide="cpu" style="color: #F44336;"></i>
+                        </div>
+                        <div class="skill-info">
+                            <div class="skill-header">
+                                <span class="skill-name">IoT & Hardware</span>
+                                <span class="skill-level-text">90%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 90%; background-color: #F44336;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Skill 6 -->
+                    <div class="skill-card">
+                        <div class="skill-icon" style="background-color: rgba(96, 125, 139, 0.1);">
+                            <i data-lucide="code" style="color: #607D8B;"></i>
+                        </div>
+                        <div class="skill-info">
+                            <div class="skill-header">
+                                <span class="skill-name">Programming Logic</span>
+                                <span class="skill-level-text">75%</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 75%; background-color: #607D8B;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates">
+        <div class="container">
+            <div class="illustrated-frame">
+                <div class="corner corner-tl"></div>
+                <div class="corner corner-tr"></div>
+                <div class="corner corner-bl"></div>
+                <div class="corner corner-br"></div>
+                
+                <div class="frame-title-wrapper">
+                    <h2 class="frame-title">Scrolls of Knowledge</h2>
+                </div>
+
+                <div class="cert-list">
+                    <!-- Cert 1 -->
+                    <div class="cert-card">
+                        <div class="cert-img-container">
+                            <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=800" alt="Web Development Bootcamp" class="cert-img">
+                        </div>
+                        <div class="cert-content">
+                            <h3 class="cert-title">N/A</h3>
+                            <p class="cert-issuer">N/A</p>
+                            <p class="cert-date"><i data-lucide="calendar" style="width: 14px;"></i> N/A</p>
+                        </div>
+                        <div class="cert-action">
+                            <button class="btn-outline">View Credential</button>
+                        </div>
+                    </div>
+
+                    <!-- Cert 2 -->
+                    <div class="cert-card">
+                        <div class="cert-img-container">
+                            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=800" alt="Java Programming Masterclass" class="cert-img">
+                        </div>
+                        <div class="cert-content">
+                            <h3 class="cert-title">N/A</h3>
+                            <p class="cert-issuer">N/A</p>
+                            <p class="cert-date"><i data-lucide="calendar" style="width: 14px;"></i> N/A</p>
+                        </div>
+                        <div class="cert-action">
+                            <button class="btn-outline">View Credential</button>
+                        </div>
+                    </div>
+
+                    <!-- Cert 3 -->
+                    <div class="cert-card">
+                        <div class="cert-img-container">
+                            <img src="https://images.unsplash.com/photo-1555099962-4199c345e5dd?auto=format&fit=crop&q=80&w=800" alt="Database Design Fundamentals" class="cert-img">
+                        </div>
+                        <div class="cert-content">
+                            <h3 class="cert-title">N/A</h3>
+                            <p class="cert-issuer">N/A</p>
+                            <p class="cert-date"><i data-lucide="calendar" style="width: 14px;"></i> N/A</p>
+                        </div>
+                        <div class="cert-action">
+                            <button class="btn-outline">View Credential</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <div class="illustrated-frame">
+                <div class="corner corner-tl"></div>
+                <div class="corner corner-tr"></div>
+                <div class="corner corner-bl"></div>
+                <div class="corner corner-br"></div>
+                
+                <div class="frame-title-wrapper">
+                    <h2 class="frame-title">Send a Message</h2>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3 style="font-size: 1.5rem; font-weight: bold; color: var(--color-accent-dark-brown); margin-bottom: 1rem;">Let's Create Magic Together</h3>
+                        <p style="color: #4b5563; line-height: 1.6; margin-bottom: 1.5rem;">
+                            I'm currently looking for internship opportunities and collaborative projects. 
+                            Whether you have a question or just want to say hi, I'll try my best to get back to you!
+                        </p>
+                        
+                        <div class="contact-info-box">
+                            <h4 style="font-weight: bold; color: var(--color-accent-dark-brown); margin-bottom: 1rem;">Contact Information</h4>
+                            <ul class="contact-list">
+                                <li class="contact-item">
+                                    <div class="contact-icon-circle">
+                                        <i data-lucide="mail"></i>
+                                    </div>
+                                    <span>Elmerjr_lopez@sjp2cd.edu.ph</span>
+                                </li>
+                                <li class="contact-item">
+                                    <div class="contact-icon-circle">
+                                        <i data-lucide="map-pin"></i>
+                                    </div>
+                                    <span>St. John Paul II College of Davao</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <form class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Name</label>
+                                <input type="text" id="name" placeholder="Your Name">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" placeholder="your@email.com">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" placeholder="Project Inquiry">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="4" placeholder="Tell me about your project..."></textarea>
+                        </div>
+                        
+                        <button type="button" class="btn btn-primary" style="width: 100%; justify-content: center;">
+                            Send Message <i data-lucide="send" style="width: 18px;"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-deco"></div>
+        <div class="footer-border"></div>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3 class="footer-title">Alex's Portfolio</h3>
+                    <p style="color: #d1d5db; line-height: 1.6;">A 3rd year BSIT student passionate about creating meaningful digital experiences with a touch of magic.</p>
+                </div>
+                <div>
+                    <h3 class="footer-subtitle">Navigation</h3>
+                    <ul class="footer-links">
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#certificates">Certificates</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer-subtitle">Connect</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i data-lucide="github"></i></a>
+                        <a href="#" class="social-link"><i data-lucide="linkedin"></i></a>
+                        <a href="#" class="social-link"><i data-lucide="twitter"></i></a>
+                        <a href="mailto:alex@example.com" class="social-link"><i data-lucide="mail"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Alex's Portfolio. All rights reserved.</p>
+                <p style="margin-top: 0.5rem; display: flex; align-items: center; justify-content: center; gap: 0.25rem;">
+                    Made with <i data-lucide="heart" style="width: 14px; color: #f87171; fill: #f87171;"></i> and a sprinkle of magic
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>

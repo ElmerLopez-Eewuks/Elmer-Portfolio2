@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alex's Portfolio | Contact</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="nav-logo">Alex.</a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="projects.html">Projects</a>
+                <a href="skills.html">Skills</a>
+                <a href="certificates.html">Certificates</a>
+                <a href="contact.html" class="active">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container frame-section">
+        <div class="illustrated-frame">
+            <div class="corner corner-tl"></div>
+            <div class="corner corner-tr"></div>
+            <div class="corner corner-bl"></div>
+            <div class="corner corner-br"></div>
+            
+            <div class="frame-title-wrapper">
+                <h2 class="frame-title">Send a Raven</h2>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h3 style="font-size: 1.5rem; font-weight: bold; color: var(--color-accent-dark-brown); margin-bottom: 1rem;">Let's Create Magic Together</h3>
+                    <p style="color: #4b5563; line-height: 1.6; margin-bottom: 1.5rem;">
+                        I'm currently looking for internship opportunities and collaborative projects. 
+                        Whether you have a question or just want to say hi, I'll try my best to get back to you!
+                    </p>
+                    
+                    <div class="contact-info-box">
+                        <h4 style="font-weight: bold; color: var(--color-accent-dark-brown); margin-bottom: 1rem;">Contact Information</h4>
+                        <ul class="contact-list">
+                            <li class="contact-item">
+                                <div class="contact-icon-circle">
+                                    <i data-lucide="mail"></i>
+                                </div>
+                                <span>alex.student@university.edu</span>
+                            </li>
+                            <li class="contact-item">
+                                <div class="contact-icon-circle">
+                                    <i data-lucide="map-pin"></i>
+                                </div>
+                                <span>College of Information Technology</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <form class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" placeholder="Your Name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" placeholder="your@email.com">
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" placeholder="Project Inquiry">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="4" placeholder="Tell me about your project..."></textarea>
+                    </div>
+                    
+                    <button type="button" class="btn btn-primary" style="width: 100%; justify-content: center;">
+                        Send Message <i data-lucide="send" style="width: 18px;"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-deco"></div>
+        <div class="footer-border"></div>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3 class="footer-title">Alex's Portfolio</h3>
+                    <p style="color: #d1d5db; line-height: 1.6;">A 3rd year BSIT student passionate about creating meaningful digital experiences with a touch of magic.</p>
+                </div>
+                <div>
+                    <h3 class="footer-subtitle">Navigation</h3>
+                    <ul class="footer-links">
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="skills.html">Skills</a></li>
+                        <li><a href="certificates.html">Certificates</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer-subtitle">Connect</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i data-lucide="github"></i></a>
+                        <a href="#" class="social-link"><i data-lucide="linkedin"></i></a>
+                        <a href="#" class="social-link"><i data-lucide="twitter"></i></a>
+                        <a href="mailto:alex@example.com" class="social-link"><i data-lucide="mail"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Alex's Portfolio. All rights reserved.</p>
+                <p style="margin-top: 0.5rem; display: flex; align-items: center; justify-content: center; gap: 0.25rem;">
+                    Made with <i data-lucide="heart" style="width: 14px; color: #f87171; fill: #f87171;"></i> and a sprinkle of magic
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
